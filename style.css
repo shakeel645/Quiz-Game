@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #1e1e2f, #252547);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 1rem;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 1rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 650px;
+  overflow: hidden;
+  position: relative;
+  color: white;
+}
+
+.screen {
+  display: none;
+  padding: 2rem;
+  text-align: center;
+}
+
+.screen.active {
+  display: block;
+}
+
+#start-screen h1, #result-screen h1 {
+  color: #ff9800;
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+}
+
+#start-screen p {
+  color: #ddd;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+}
+
+.quiz-header {
+  margin-bottom: 1rem;
+}
+
+#question-text {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.quiz-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+.answers-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 1.5rem;
+}
+
+.answer-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid transparent;
+  border-radius: 10px;
+  padding: 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.3s ease;
+  color: white;
+  font-size: 1rem;
+}
+
+.answer-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.answer-btn.correct {
+  background: #2ecc71;
+  border-color: #27ae60;
+}
+
+.answer-btn.incorrect {
+  background: #e74c3c;
+  border-color: #c0392b;
+}
+
+.progress-bar {
+  height: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+  overflow: hidden;
+  margin-top: 25px;
+}
+
+.progress {
+  height: 100%;
+  background: #ff9800;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+.result-info {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.result-info p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+#result-message {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+button {
+  background: #ff9800;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #fff;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #e68900;
+}
+
+@media (max-width: 500px) {
+  .screen {
+    padding: 1rem;
+  }
+  #start-screen h1, #result-screen h1 {
+    font-size: 2rem;
+  }
+  #question-text {
+    font-size: 1.2rem;
+  }
+  .answer-btn {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+}
